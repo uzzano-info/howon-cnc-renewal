@@ -5,207 +5,24 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dizfactree | Digital Fabrication Workshop</title>
-  <meta name="description" content="디즈팩트리 - CNC 라우팅, 레이저 커팅/각인, UV 평판 인쇄 및 복합재단 전문 테크니컬 디자인 워크샵." />
+  <title>호원CNC - 산업용 레이저 및 CNC 전문</title>
+  <meta name="description" content="레이저 커팅기, CNC 조각기, 채널밴딩기 전문 업체 호원CNC. 최고 수준의 산업용 장비와 솔루션을 제공합니다." />
 </head>
 
 <body>
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="container">
-      <a href="#" class="brand">DIZFACTREE</a>
+      <a href="#" class="brand">HOWON<span>CNC</span></a>
       <div class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#event-rental">Event & Rental</a>
-        <a href="#materials">Materials</a>
-        <a href="#inquiry" class="btn-nav">Inquiry</a>
+        <a href="#hero" class="active">Home</a>
+        <a href="#products">Products</a>
+        <a href="#inquiry">Inquiry & A/S</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section id="hero" class="hero">
-    <div class="hero-content">
-      <h1>BEYOND<br>FABRICATION</h1>
-      <p>CNC Routing, Laser Processing, UV Printing — Making your ideas tangible with absolute precision.</p>
-      <a href="#services" class="btn btn-outline">Explore Works</a>
-    </div>
-    <div class="hero-scroll">SCROLL</div>
-  </section>
-
-  <!-- Services / Minimalist Gallery -->
-  <section id="services" class="services section">
-    <div class="container">
-      <h2 class="section-heading">Our Services</h2>
-      <div class="service-grid" id="portfolio">
-        <div class="service-card" onclick="openPortfolio('cnc')">
-          <div class="card-bg"
-            style="background-image: url('https://images.unsplash.com/photo-1565439395276-80cd4db72be8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')">
-          </div>
-          <h3>CNC Routing</h3>
-          <p>Wood, Acrylic, Metal</p>
-        </div>
-        <div class="service-card" onclick="openPortfolio('laser')">
-          <div class="card-bg"
-            style="background-image: url('https://images.unsplash.com/photo-1620023423714-38c201d4aab7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')">
-          </div>
-          <h3>Laser Cutting & Engraving</h3>
-          <p>Precision Details, Cylindrical</p>
-        </div>
-        <div class="service-card" onclick="openPortfolio('uv')">
-          <div class="card-bg"
-            style="background-image: url('https://images.unsplash.com/photo-1605330386760-478aa650c8fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')">
-          </div>
-          <h3>UV Flatbed Printing</h3>
-          <p>High-res on any material</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Event & Rental Landing (Video BG) -->
-  <section id="event-rental" class="event-rental section">
-    <!-- High-impact video background -->
-    <video autoplay muted loop playsinline class="bg-video">
-      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-    </video>
-    <div class="overlay"></div>
-    <div class="container content">
-      <h2>On-site Laser Event & Equipment Rental</h2>
-      <p>Elevate your brand experiences with our on-site live engraving services and industrial equipment rentals geared
-        towards B2B clients.</p>
-      <a href="#inquiry" class="btn btn-solid" onclick="document.querySelector('input[value=event]').click()">Request a
-        Quote</a>
-    </div>
-  </section>
-
-  <!-- Material & Stock -->
-  <section id="materials" class="materials section">
-    <div class="container">
-      <h2 class="section-heading">Materials & Stock</h2>
-      <div class="material-ui">
-        <div class="material-filters">
-          <button class="filter-btn active" data-filter="wood">Wood</button>
-          <button class="filter-btn" data-filter="acrylic">Acrylic</button>
-          <button class="filter-btn" data-filter="metal">Metal</button>
-          <button class="filter-btn" data-filter="glass">Glass/Special</button>
-        </div>
-        <div class="material-grid" id="material-grid">
-          <!-- Rendered via JS -->
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Automated Inquiry Workflow -->
-  <section id="inquiry" class="inquiry section">
-    <div class="container">
-      <h2 class="section-heading">Automated Inquiry</h2>
-      <div class="multi-step-form" id="inquiry-form">
-
-        <div class="step-progress">
-          <div class="step active" data-step="1">1. Service</div>
-          <div class="step" data-step="2">2. Materials</div>
-          <div class="step" data-step="3">3. Upload & Details</div>
-        </div>
-
-        <!-- Step 1: Service Selection -->
-        <div class="form-step active" id="step-1">
-          <h3>Select Service</h3>
-          <div class="service-select">
-            <label class="radio-card"><input type="radio" name="service" value="cnc" checked> <span>CNC
-                Routing</span></label>
-            <label class="radio-card"><input type="radio" name="service" value="laser"> <span>Laser
-                Cutting/Engraving</span></label>
-            <label class="radio-card"><input type="radio" name="service" value="uv"> <span>UV Printing</span></label>
-            <label class="radio-card"><input type="radio" name="service" value="event"> <span>Event / Equipment
-                Rental</span></label>
-          </div>
-          <div class="form-actions">
-            <button class="btn btn-solid next-btn" onclick="nextStep(2)">Next Step</button>
-          </div>
-        </div>
-
-        <!-- Step 2: Material Specs -->
-        <div class="form-step" id="step-2">
-          <h3>Material Specifications</h3>
-          <div class="input-group">
-            <label>Material Type</label>
-            <select name="material_type">
-              <option value="wood">Wood / Plywood</option>
-              <option value="acrylic">Acrylic</option>
-              <option value="metal">Metal (Aluminum, Brass)</option>
-              <option value="other">Other / Provided by me</option>
-            </select>
-          </div>
-          <div class="input-group">
-            <label>Thickness (mm)</label>
-            <input type="number" name="thickness" placeholder="e.g. 5" min="1">
-          </div>
-          <div class="form-actions">
-            <button class="btn btn-outline prev-btn" onclick="prevStep(1)">Back</button>
-            <button class="btn btn-solid next-btn" onclick="nextStep(3)">Next Step</button>
-          </div>
-        </div>
-
-        <!-- Step 3: Upload & Details -->
-        <div class="form-step" id="step-3">
-          <h3>Upload CAD/Vector & Details</h3>
-          <div class="input-group file-upload" onclick="document.getElementById('cad_file').click()">
-            <label>Click to Upload File (DXF, AI, PDF)</label>
-            <input type="file" id="cad_file" name="cad_file" accept=".dxf,.ai,.pdf,.zip" style="display:none;"
-              onchange="document.getElementById('file-name').innerText = this.files[0]?.name || ''">
-            <div id="file-name" style="margin-top: 1rem; color: var(--accent);"></div>
-          </div>
-          <div class="grid-2-col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-            <div class="input-group">
-              <label>Company / Name</label>
-              <input type="text" name="company" required placeholder="Dizfactree Corp">
-            </div>
-            <div class="input-group">
-              <label>Contact Email</label>
-              <input type="email" name="email" required placeholder="hello@dizfactree.com">
-            </div>
-          </div>
-          <div class="input-group">
-            <label>Additional Notes</label>
-            <textarea name="notes" rows="4" placeholder="Describe your project, quantity, deadlines..."></textarea>
-          </div>
-          <div class="form-actions">
-            <button class="btn btn-outline prev-btn" onclick="prevStep(2)">Back</button>
-            <button class="btn btn-solid submit-btn" onclick="submitForm()">Submit Inquiry</button>
-          </div>
-        </div>
-
-        <!-- Success State -->
-        <div class="form-step" id="step-success" style="text-align:center; padding: 4rem 2rem;">
-          <h3 style="color:#ffffff; font-size: 2rem; margin-bottom: 1rem;">Inquiry Submitted!</h3>
-          <p style="margin-bottom: 2rem;">Your request has been forwarded to our team and the files are securely stored.
-            We will contact you shortly.</p>
-          <button class="btn btn-outline" onclick="resetForm()">Submit Another Inquiry</button>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Fullscreen Portfolio Modal -->
-  <div id="portfolio-modal" class="modal">
-    <button class="close-modal" onclick="closePortfolio()">✕</button>
-    <div class="modal-content">
-      <div id="portfolio-content">
-        <!-- Rendered via JS -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer style="border-top: 1px solid var(--border); padding: 2rem 0; text-align: center;">
-    <div class="container">
-      <p style="font-size: 0.85rem; letter-spacing: 0.05em;">&copy; 2026 Dizfactree Workshop. All rights reserved.</p>
-    </div>
-  </footer>
+  <div id="app"></div>
 
   <script type="module" src="/main.js"></script>
 </body>
